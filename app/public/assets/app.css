@@ -1,0 +1,398 @@
+:root{
+  --bg0:#0b0d10;
+  --bg1:#10141b;
+  --panel:#141a24;
+  --panel2:#0f131a;
+  --stroke:rgba(255,255,255,.10);
+  --text:rgba(255,255,255,.88);
+  --muted:rgba(255,255,255,.62);
+  --gold:#c9a86a;
+  --gold2:#e1c58b;
+  --link:#b9d6ff;
+  --danger:#ff4d6d;
+}
+
+html,body{height:100%}
+
+body.app-body{
+  margin:0;
+  background:
+    radial-gradient(900px 650px at 18% 8%, rgba(201,168,106,.10), transparent 60%),
+    radial-gradient(900px 650px at 85% 18%, rgba(185,214,255,.10), transparent 60%),
+    linear-gradient(180deg, var(--bg0) 0%, var(--bg1) 60%, var(--bg0) 100%);
+  color:var(--text);
+  font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Arial;
+}
+
+/* NAVBAR */
+
+.app-navbar{
+  background: rgba(10,12,16,.72);
+  border-bottom: 1px solid rgba(255,255,255,.08);
+  backdrop-filter: blur(10px);
+}
+
+.app-brand{
+  color: var(--gold2) !important;
+  letter-spacing: .4px;
+  font-weight: 700;
+}
+
+.app-toggler{
+  border-color: rgba(255,255,255,.18) !important;
+}
+.app-toggler .navbar-toggler-icon{
+  filter: brightness(1.2);
+}
+
+.app-navlink{
+  color: rgba(255,255,255,.78) !important;
+  padding: .55rem .8rem !important;
+  border-radius: .7rem;
+  transition: background .15s ease, color .15s ease;
+}
+.app-navlink:hover,
+.app-navlink:focus{
+  color: rgba(255,255,255,.92) !important;
+  background: rgba(255,255,255,.06);
+}
+
+/* LINKS */
+
+a{
+  color: var(--link);
+  text-decoration: none;
+}
+a:hover{ color: #d7e8ff; }
+
+/* PANELS */
+
+.app-panel{
+  background: linear-gradient(180deg, rgba(20,26,36,.92), rgba(15,19,26,.92));
+  border: 1px solid rgba(255,255,255,.10);
+  border-radius: 16px;
+  padding: 18px;
+  box-shadow: 0 18px 45px rgba(0,0,0,.45);
+}
+
+.app-sticky{ position: sticky; top: 18px; }
+
+/* HEADINGS */
+
+h1,h2,h3,h4,h5{
+  color: rgba(255,255,255,.92);
+}
+
+/* FORMS */
+
+.form-label{
+  color: var(--muted);
+}
+
+.form-control,
+.form-select,
+textarea{
+  background-color: rgba(255,255,255,.06) !important;
+  border: 1px solid rgba(255,255,255,.14) !important;
+  color: var(--text) !important;
+}
+
+.form-control::placeholder,
+textarea::placeholder{
+  color: rgba(255,255,255,.55);
+}
+
+.form-control:focus,
+.form-select:focus,
+textarea:focus{
+  background-color: rgba(255,255,255,.08) !important;
+  border-color: rgba(201,168,106,.55) !important;
+  box-shadow: 0 0 0 .2rem rgba(201,168,106,.18) !important;
+  color: var(--text) !important;
+}
+
+/* Dropdown options (browser popup) */
+.form-select option{
+  background-color: #ffffff;
+  color: #000000;
+}
+
+/* CARDS */
+
+.card{
+  background: rgba(255,255,255,.03) !important;
+  border: 1px solid rgba(255,255,255,.10) !important;
+  border-radius: 16px !important;
+  color: var(--text) !important;
+}
+
+/* BUTTONS */
+
+.btn.app-btn{
+  border-radius: 12px;
+  padding: .55rem .9rem;
+  font-weight: 600;
+  border: 1px solid transparent;
+}
+
+.btn.app-btn-outline{
+  background: transparent;
+  border-color: rgba(201,168,106,.45);
+  color: rgba(255,255,255,.88);
+}
+.btn.app-btn-outline:hover{
+  background: rgba(201,168,106,.10);
+  border-color: rgba(201,168,106,.70);
+  color: rgba(255,255,255,.95);
+}
+
+.btn.btn-primary{
+  background: rgba(201,168,106,.92) !important;
+  border-color: rgba(201,168,106,.92) !important;
+  color: #141117 !important;
+  font-weight: 700;
+}
+.btn.btn-primary:hover{
+  background: rgba(225,197,139,.98) !important;
+  border-color: rgba(225,197,139,.98) !important;
+  color: #141117 !important;
+}
+
+/* LIST GROUP */
+
+.list-group{
+  border-radius: 14px;
+  overflow: hidden;
+}
+
+.list-group-item{
+  background: rgba(255,255,255,.03) !important;
+  border-color: rgba(255,255,255,.08) !important;
+  color: rgba(255,255,255,.84) !important;
+}
+.list-group-item:hover{
+  background: rgba(255,255,255,.06) !important;
+  color: rgba(255,255,255,.94) !important;
+}
+.list-group-item.active{
+  background: rgba(201,168,106,.16) !important;
+  border-color: rgba(201,168,106,.35) !important;
+  color: rgba(255,255,255,.95) !important;
+}
+
+/* TABLES */
+
+.table{
+  --bs-table-bg: transparent;
+  --bs-table-color: rgba(255,255,255,.86);
+  --bs-table-hover-bg: rgba(255,255,255,.05);
+  --bs-table-hover-color: rgba(255,255,255,.95);
+  --bs-table-border-color: rgba(255,255,255,.07);
+  color: rgba(255,255,255,.86);
+}
+.table > :not(caption) > * > *{
+  background-color: transparent !important;
+  color: rgba(255,255,255,.84) !important;
+  border-color: rgba(255,255,255,.07) !important;
+}
+.table thead th{
+  color: rgba(255,255,255,.45) !important;
+  font-size: .72rem;
+  font-weight: 700;
+  letter-spacing: .5px;
+  text-transform: uppercase;
+}
+.table tbody tr:hover > *{
+  background-color: rgba(255,255,255,.04) !important;
+  color: rgba(255,255,255,.95) !important;
+}
+.text-muted, .table .text-muted{ color: rgba(255,255,255,.42) !important; }
+
+/* AUTH / BACKGROUND */
+
+#space{
+  position:absolute;
+  inset:0;
+  width:100%;
+  height:100%;
+  z-index:0;
+}
+
+.auth-overlay{
+  position:absolute;
+  inset:0;
+  background:
+    radial-gradient(circle at 30% 20%, rgba(201,168,106,.12), transparent 40%),
+    linear-gradient(180deg, rgba(11,13,16,.55), rgba(11,13,16,.85));
+  z-index:1;
+}
+
+.auth-shell{
+  position:relative;
+  z-index:2;
+}
+/* Table selects/inputs — focus ring only (dark theme handles the rest) */
+.table .form-select:focus,
+.table select:focus,
+.table .form-control:focus{
+  border-color: rgba(201,168,106,.60) !important;
+  box-shadow: 0 0 0 .2rem rgba(201,168,106,.18) !important;
+}
+
+/* ── STAT CARDS ──────────────────────────────────────────────────────────── */
+
+.stat-card{
+  position:relative;
+  overflow:hidden;
+  padding:1.2rem 1.2rem .9rem;
+  border-radius:16px;
+  border:1px solid rgba(255,255,255,.10);
+  background:linear-gradient(135deg,rgba(20,26,36,.95),rgba(15,19,26,.95));
+  transition:transform .2s ease,box-shadow .2s ease;
+}
+.stat-card:hover{
+  transform:translateY(-2px);
+  box-shadow:0 20px 50px rgba(0,0,0,.55);
+}
+.stat-card-glow{
+  position:absolute;
+  inset:0;
+  border-radius:inherit;
+  opacity:.07;
+  pointer-events:none;
+}
+.stat-icon{ font-size:1.6rem; line-height:1; margin-bottom:.45rem; }
+.stat-number{
+  font-size:2.3rem;
+  font-weight:800;
+  line-height:1;
+  letter-spacing:-1px;
+  color:rgba(255,255,255,.93);
+  margin-bottom:.2rem;
+}
+.stat-label{
+  font-size:.72rem;
+  font-weight:600;
+  letter-spacing:.5px;
+  text-transform:uppercase;
+  color:var(--muted);
+}
+
+/* ── ACTION CARDS ────────────────────────────────────────────────────────── */
+
+.action-card{
+  display:flex;
+  flex-direction:column;
+  padding:1.2rem;
+  border-radius:16px;
+  border:1px solid rgba(255,255,255,.10);
+  background:rgba(255,255,255,.03);
+  transition:background .18s,border-color .18s,transform .18s;
+  height:100%;
+}
+.action-card:hover{
+  background:rgba(255,255,255,.055);
+  border-color:rgba(255,255,255,.16);
+  transform:translateY(-1px);
+}
+.action-card-icon{ font-size:1.5rem; margin-bottom:.55rem; }
+.action-card-title{ font-weight:600; margin-bottom:.28rem; color:rgba(255,255,255,.9); }
+.action-card-text{ font-size:.84rem; color:var(--muted); flex-grow:1; margin-bottom:.75rem; line-height:1.5; }
+
+/* ── STATUS BADGES ───────────────────────────────────────────────────────── */
+
+.status-badge{
+  display:inline-block;
+  font-size:.66rem;
+  font-weight:700;
+  letter-spacing:.55px;
+  text-transform:uppercase;
+  padding:.23em .65em;
+  border-radius:20px;
+  white-space:nowrap;
+}
+.status-pending    { background:rgba(251,191,36,.14);  color:#fbbf24; border:1px solid rgba(251,191,36,.28); }
+.status-approved   { background:rgba(74,222,128,.14);  color:#4ade80; border:1px solid rgba(74,222,128,.28); }
+.status-in_progress{ background:rgba(96,165,250,.14);  color:#60a5fa; border:1px solid rgba(96,165,250,.28); }
+.status-ready      { background:rgba(167,139,250,.14); color:#a78bfa; border:1px solid rgba(167,139,250,.28); }
+.status-completed  { background:rgba(156,163,175,.14); color:#9ca3af; border:1px solid rgba(156,163,175,.28); }
+.status-rejected   { background:rgba(248,113,113,.14); color:#f87171; border:1px solid rgba(248,113,113,.28); }
+.status-cancelled  { background:rgba(248,113,113,.14); color:#f87171; border:1px solid rgba(248,113,113,.28); }
+
+/* ── STATUS STEP DOTS ────────────────────────────────────────────────────── */
+
+.status-steps{ display:flex; gap:3px; align-items:center; margin-top:5px; }
+.step-dot{
+  width:6px; height:6px;
+  border-radius:50%;
+  background:rgba(255,255,255,.12);
+  flex-shrink:0;
+}
+.step-dot.done   { background:var(--gold); }
+.step-dot.active { background:var(--gold2); box-shadow:0 0 0 2px rgba(201,168,106,.32); }
+.step-dot.fail   { background:#f87171; }
+
+/* ── TOAST ───────────────────────────────────────────────────────────────── */
+
+.app-toast{
+  background:rgba(18,23,32,.97);
+  border:1px solid rgba(255,255,255,.12);
+  border-radius:12px;
+  color:rgba(255,255,255,.88);
+  box-shadow:0 12px 32px rgba(0,0,0,.55);
+  backdrop-filter:blur(14px);
+  min-width:240px;
+  max-width:320px;
+}
+
+/* ── DARK MODAL ──────────────────────────────────────────────────────────── */
+
+.app-modal .modal-content{
+  background:var(--panel);
+  border:1px solid rgba(255,255,255,.10);
+  border-radius:16px;
+  color:var(--text);
+}
+
+/* ── TABLE SEARCH ────────────────────────────────────────────────────────── */
+
+.search-wrap{ position:relative; }
+.search-wrap .bi-search{
+  position:absolute;
+  left:.75rem;
+  top:50%;
+  transform:translateY(-50%);
+  color:var(--muted);
+  pointer-events:none;
+  font-size:.9rem;
+}
+#table-search{ padding-left:2.1rem; }
+
+/* ── STATUS FILTER TABS ──────────────────────────────────────────────────── */
+
+.status-tab{
+  background:rgba(255,255,255,.06);
+  border:1px solid rgba(255,255,255,.10);
+  color:var(--muted);
+  border-radius:20px;
+  padding:.28em .85em;
+  font-size:.75rem;
+  font-weight:600;
+  letter-spacing:.3px;
+  cursor:pointer;
+  transition:background .15s,border-color .15s,color .15s;
+}
+.status-tab:hover{
+  background:rgba(255,255,255,.10);
+  color:var(--text);
+}
+.status-tab.active{
+  background:rgba(201,168,106,.18);
+  border-color:rgba(201,168,106,.45);
+  color:var(--gold2);
+}
+
+/* ── CLICKABLE ROWS ──────────────────────────────────────────────────────── */
+
+tr.appt-row{ cursor:pointer; }
+tr.appt-row:hover td{ background:rgba(255,255,255,.03); }

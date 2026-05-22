@@ -1,65 +1,42 @@
-# Docker template for PHP projects
-This repository provides a starting template for PHP application development.
-
-It contains:
-* NGINX webserver
-* PHP FastCGI Process Manager with PDO MySQL support
-* MariaDB (GPL MySQL fork)
-* PHPMyAdmin
-* Composer
-* Composer package [nikic/fast-route](https://github.com/nikic/FastRoute) for routing
-
-## Setup
-
-1. Install Docker Desktop on Windows or Mac, or Docker Engine on Linux.
-1. Clone the project
-
-## Usage
-
-In a terminal, from the cloned project folder, run:
-```bash
-docker compose up
-```
-
-### Composer Autoload
-
-This template is configured to use Composer for PSR-4 autoloading:
-
-- Namespace `App\\` is mapped to `app/src/`.
-
-To install dependencies and generate the autoloader, run:
-
-```bash
-docker compose run --rm php composer install
-```
-
-If you add new classes or change namespaces, regenerate the autoloader:
-
-```bash
-docker compose run --rm php composer dump-autoload
-```
-
-Example usage is wired in `app/public/index.php` and a sample class exists at `app/src/hello.php`.
-
-### NGINX
-
-NGINX will now serve files in the app/public folder.
-
-Go to [http://localhost/hello.php](http://localhost/hello.php). You should see a hello world message.
-
-### PHPMyAdmin
-
-PHPMyAdmin provides basic database administration. It is accessible at [localhost:8080](localhost:8080).
-
-Credentials are defined in `docker-compose.yml`. They are: developer/secret123
+Login Info:
+admin hamzasultan610@gmail.com 
+technician ling@gmail.com
+client johnsmith@gmail.com
+password is 1234 for all 
 
 
-### Stopping the docker container
 
-If you want to stop the containers, press Ctrl+C. 
 
-Or run:
-```bash
-docker compose down
-```
+
+
+Hello Professor I hope you are doing good and currently reading this i orginally said i would add email and python functionality like this 
+# Simple Linear Regression using least squares
+
+x = [1, 2, 3, 4, 5]
+y = [2, 4, 5, 4, 6]
+
+n = len(x)
+
+mean_x = sum(x) / n
+mean_y = sum(y) / n
+
+numerator = 0
+denominator = 0
+
+for i in range(n):
+    numerator += (x[i] - mean_x) * (y[i] - mean_y)
+    denominator += (x[i] - mean_x) ** 2
+
+m = numerator / denominator
+b = mean_y - m * mean_x
+
+print("Slope (m):", m)
+print("Intercept (b):", b)
+
+def predict(x_value):
+    return m * x_value + b
+
+print("Prediction for x = 6:", predict(6))
+
+this is not for this and would be different but i didnt since i needed a lot of data and also for email holy there was too much to learn and put inside the project and due to time contraints and some problems was unable to i also made a lot of mistakes and propably going to fail which is good also the api was the simplest i could do just hets the data for appointments 
 
